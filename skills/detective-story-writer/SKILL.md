@@ -7,6 +7,10 @@ version: 1.0.0
 
 # Detective Story Writer
 
+## Important â€” Characters
+
+Use fictional names and backgrounds for all characters, including villains, suspects, and victims. A story that identifies or could plausibly be identified as a real living person â€” particularly one portrayed negatively or accused of a crime â€” can create defamation liability. If the user asks for a story involving a real named person, ask them to use a fictional stand-in instead.
+
 ## What This Skill Does
 Writes an original detective or mystery short story and delivers it as a beautifully formatted PDF or Word document ready to read, share, or print.
 
@@ -117,4 +121,3 @@ Ask: "Would you like a different version â€” a different culprit, a stronge
 
 ## Expected Output
 A PDF or Word document containing an original detective or mystery short story, saved to the user's Downloads folder. The story should feature a clear crime, a defined investigator, 2â€“5 suspects with plausible motives, planted clues that lead to a satisfying revelation, and at least one red herring. Formatting should be clean and literary (Georgia or Garamond, correct paragraph indentation, 1-inch margins).
-
