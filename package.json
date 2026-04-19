@@ -1,0 +1,20 @@
+﻿{
+  "name": "openclaw-short-story-writing-pack",
+  "version": "1.0.0",
+  "description": "Five AI-powered skills for writing original short stories in any genre",
+  "author": "Skills Company",
+  "license": "MIT",
+  "skillsmp": {
+    "type": "skill-pack",
+    "tier": "premium",
+    "price": 12,
+    "skills": [
+      "skills/fiction-story-writer",
+      "skills/detective-story-writer",
+      "skills/comedy-story-writer",
+      "skills/romance-story-writer",
+      "skills/bedtime-story-writer"
+    ]
+  }
+}
+
